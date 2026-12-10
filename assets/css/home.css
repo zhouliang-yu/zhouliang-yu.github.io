@@ -65,12 +65,7 @@ a:hover, a:focus-visible {
   margin-block: clamp(18px, 3vw, 36px);
 }
 
-.fold {
-  position: relative;
-  width: 100%;
-}
-
-.fold img {
+.spread img {
   display: block;
   width: 100%;
   height: auto;
@@ -78,126 +73,6 @@ a:hover, a:focus-visible {
     linear-gradient(90deg, transparent, black 6%, black 94%, transparent),
     linear-gradient(180deg, transparent, black 6%, black 94%, transparent);
   mask-composite: intersect;
-}
-
-.fold-mark summary {
-  position: absolute;
-  z-index: 2;
-  left: var(--x);
-  top: var(--y);
-  transform: translate(-50%, -50%);
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  list-style: none;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.fold-mark summary::-webkit-details-marker {
-  display: none;
-}
-
-.fold-mark summary::before {
-  content: "";
-  width: 12px;
-  height: 12px;
-  border: 1px solid var(--bronze);
-  border-radius: 50%;
-  background: radial-gradient(circle, var(--ink) 0 2px, var(--paper) 2.5px);
-}
-
-.fold-mark details[open] summary::before, .fold-mark summary:active::before {
-  border-color: var(--ink);
-  background: radial-gradient(circle, var(--ink) 0 3px, var(--paper) 3.5px);
-}
-
-.fold-mark summary:focus-visible {
-  outline: 1px solid var(--ink);
-  outline-offset: -9px;
-  border-radius: 50%;
-}
-
-.fold-mark summary span {
-  position: absolute;
-  bottom: calc(50% + 10px);
-  padding: 1px 6px;
-  color: var(--ink);
-  background: var(--paper);
-  font: italic 15px/1.3 Baskerville, Georgia, serif;
-  pointer-events: none;
-  opacity: 0;
-}
-
-.fold-mark svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  fill: none;
-  stroke: var(--bronze);
-  stroke-width: 1.3px;
-  opacity: 0;
-  transition: opacity 160ms ease;
-}
-
-.fold-mark path {
-  vector-effect: non-scaling-stroke;
-  stroke-linejoin: round;
-  stroke-linecap: round;
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  transition: stroke-dashoffset 260ms ease-out;
-}
-
-.fold-mark:has(details[open], summary:focus-visible) svg,
-.fold-mark summary:focus-visible span {
-  opacity: 1;
-}
-
-.fold-mark:has(details[open], summary:focus-visible) path {
-  stroke-dashoffset: 0;
-}
-
-@media (hover: hover) {
-  .fold-mark:has(summary:hover) svg,
-  .fold-mark summary:hover span {
-    opacity: 1;
-  }
-
-  .fold-mark:has(summary:hover) path {
-    stroke-dashoffset: 0;
-  }
-}
-
-.fold-note {
-  position: absolute;
-  z-index: 3;
-  bottom: 0;
-  left: 0;
-  max-width: 30ch;
-  padding: 8px 12px;
-  border-left: 1px solid var(--bronze);
-  background: var(--paper);
-  font-size: 16px;
-  line-height: 1.35;
-  text-wrap: pretty;
-}
-
-.fold-note b {
-  display: block;
-  margin-bottom: 3px;
-  color: var(--bronze);
-  font-weight: 400;
-  font-style: italic;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .fold-mark svg, .fold-mark path {
-    transition: none;
-  }
 }
 
 .spread p {
@@ -235,7 +110,7 @@ nav {
     margin-block: 16px 27px;
   }
 
-  .fold {
+  .spread img {
     width: min(82%, 270px);
   }
 
