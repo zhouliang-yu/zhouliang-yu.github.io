@@ -54,6 +54,8 @@ a:hover, a:focus-visible {
 }
 
 .affiliation {
+  display: inline;
+  font: inherit;
   font-style: italic;
 }
 
