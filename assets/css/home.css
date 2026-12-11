@@ -65,14 +65,22 @@ a:hover, a:focus-visible {
   margin-block: clamp(18px, 3vw, 36px);
 }
 
-.spread img {
+.fold-art {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 1;
+  /* A 144px copy of the artwork is visible while the selected image downloads. */
+  background: center / cover no-repeat url("data:image/webp;base64,UklGRnYDAABXRUJQVlA4IGoDAABwGgCdASqQAJAAPpVEnkyloyKio5HKGLASiWkA1Bmhmfv4BOicg9KWIjFBy4Q6lC9V38t5R2i1DPHwJfLDjKdRdc0ayb8dVJKdC7jHUGOy453V2HSPh3sW8JODz2PVv2NiT/yviYnRP+C+7vFIrvF4NHOPquT3tRt73WH/vfmUwDlbyxNOzvIJFtlMNwDQxMUAZ9T5sdl+6vI2SkKWep/cYvqZHh+G9amoB0h5pgsBnT3ymMnECPmWj3ZCsWSMvSTaJQ8mbo055FFGIdpl9KPorMTYnoACo+udG9cIAP75HdW0BUKtqBRABH001sOAwjma2D4cYufaCW0uxwZS7iNEKw9ERDCaFy1BBlf2BnOU58aEXERLH38LQM17gSLQom6sw8hLXhmWmYT+ktREk+OwkOJ3Lqu33T4rYpKbJnm+fgIuzT+OTMfVtnYL4NdVHoF+EipmEHvh3X7kot17dXgXmEOeZMjSnYUUnZlI9vlEdlnCgT0HXDJiv3hJiodGuV0lpk5s3bzSq0NHUCUM2GaGixhII6tmfxt6UlMHzPk55Ty1afniS16FRVK8ZAeYT+8Efr6QY/wgqnBacp9MIZP4Z2DQoO6m5xuZWhNnUOcKEe8881zRoHWONazbunY3SVd4gdHwDhcTfTM5PcAkuUf8dgiMRZt5Ch9TUPrvd4wJ5U3LzMp6w7iNmugMGA2lxRwZXBvkr81fO9qzlSN+YdUcqfS9TvqMa9+2yN9Eqkj4BnzOX1OiHFFjJdhFgi/Omfdgqnv7bxwbhgClBVhatUUHbgX6hUYiF2AscPpR3dh6s5++65h/mPo5oNnsg7smEyF8G1u4d1JY00BnI/fH0wo485d57iClmbLgB2RXIV7AyLWwmG6LrY5CcKQM2H6h/qnmGb+X7tmzRW/qgEAbTujEpGwrlW45I0UHhOXdO8EA8FNx0nqe+1S1MJrtD+y1vKM7UUBe1N2QiMKYr6HuzdmuNMDWgrJMx4fwFbdjPtDws8XoiJn6/bBVU4S0dyYXMMpHqmU5Fz/Ryewb6khKoc2nzuq9qzHPVLGQD3ewFCsggNllltglHiFPnRSgGttapJ9Hs3KOeFXLl9bQSGoW8tDDlwlMhUZCF+c/Z6E9Nhh43HqpQVLSw5p1waxgrXs6JxvXBmrVUAPi2IAA");
   mask-image:
     linear-gradient(90deg, transparent, black 6%, black 94%, transparent),
     linear-gradient(180deg, transparent, black 6%, black 94%, transparent);
   mask-composite: intersect;
+}
+
+.fold-art img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .spread p {
@@ -110,7 +118,7 @@ nav {
     margin-block: 16px 27px;
   }
 
-  .spread img {
+  .fold-art {
     width: min(82%, 270px);
   }
 

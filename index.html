@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Zhouliang Yu — Researcher in LLM, SphereLab">
   <meta name="author" content="Zhouliang Yu 郁昼亮">
-  <link rel="stylesheet" href="assets/css/home.css?v=578bb61b64">
+  <link rel="stylesheet" href="assets/css/home.css?v=51386eea85">
   <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
 </head>
 <body id="top">
@@ -16,8 +16,13 @@
       <a class="affiliation" href="https://spherelab.ai/" target="_blank" rel="noopener">SphereLab</a>
     </header>
     <div class="spread" id="research">
-      <img src="images/oblique-fold.jpg" width="1024" height="1024"
-           alt="Fine copper lines form angular planes split by a diagonal gap on dark paper.">
+      <picture class="fold-art">
+        <source type="image/webp"
+                srcset="images/oblique-fold-320.webp 320w, images/oblique-fold-560.webp 560w, images/oblique-fold-960.webp 960w"
+                sizes="(max-width: 580px) min(270px, calc(82vw - 36px)), (max-width: 1024px) 46vw, 470px">
+        <img src="images/oblique-fold.jpg" width="1024" height="1024" fetchpriority="high"
+             alt="Fine copper lines form angular planes split by a diagonal gap on dark paper.">
+      </picture>
       <p>
         I’m thinking about
         <strong>language model pretraining</strong>
